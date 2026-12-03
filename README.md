@@ -1,7 +1,5 @@
-# AI-Powered-LinkedIn-Content-Management-&-Publishing
+# AI-Powered-LinkedIn-Content-Management-&-Publishing Automation
 An n8n workflow that automates LinkedIn content generation, editing, review, approval, scheduling and publishing with human oversight.
-
-# AI-Powered LinkedIn Content Management & Publishing Automation
 
 ## Project Overview
 
